@@ -2,3 +2,6 @@
 "Este proyecto es creado por matthew flores" 
 "## DESCRIPCI‡N" 
 "En este proyecto se buscara incluir pr†cticas relacionadas a git y github" 
+"## Funcionalidades" 
+"- Suma de n£meros" 
+"- Multiplicaci¢n de n£meros" 
